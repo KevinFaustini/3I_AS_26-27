@@ -1,3 +1,9 @@
+/*
+    Data: 09.12.2026
+    Author: Kevin Faustini
+    Description: Mini-calcolatrice
+*/
+
 #include <stdio.h>
 int main(){
     int num1 = 0;
