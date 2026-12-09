@@ -5,13 +5,13 @@ int main(){
     char operatore;
     char junk;
 
-    printf("Inserisci un numero");
+    printf("Inserisci un numero: \n");
     scanf("%d", &num1);
 
     printf("Inserisci l'operatore (+, -, *, /): ");
     scanf(" %c", &operatore);
 
-    printf("Inserisci un numero");
+    printf("Inserisci un numero: \n");
     scanf("%d", &num2);
 
     switch(operatore){
