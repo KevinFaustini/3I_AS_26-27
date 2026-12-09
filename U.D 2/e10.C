@@ -6,13 +6,13 @@ int main(){
     char junk;
 
     printf("Inserisci un numero");
-    scanf("%d", num1);
+    scanf("%d", &num1);
 
     printf("Inserisci l'operatore (+, -, *, /): ");
     scanf(" %c", &operatore);
 
     printf("Inserisci un numero");
-    scanf("%d", num2);
+    scanf("%d", &num2);
 
     switch(operatore){
         case '+':
