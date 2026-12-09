@@ -28,9 +28,7 @@ int main(){
             break;
 
         case '/':
-            // Controllo per evitare la divisione per zero
-            if (num2 != 0) {
-                // Uso (float) per ottenere anche i decimali se la divisione non è esatta
+            if (num2 == 0) {
                 printf("Risultato: %d / %d = %.2f\n", num1, num2, (float)num1 / num2);
             } else {
                 printf("Errore: impossibile dividere per zero!\n");
@@ -38,7 +36,6 @@ int main(){
             break;
 
         default:
-            // Eseguito se 'operatore' non corrisponde a nessuno dei casi precedenti
             printf("Errore: operatore '%c' non valido.\n", operatore);
             break;
     }
